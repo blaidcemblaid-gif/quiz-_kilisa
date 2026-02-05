@@ -1,0 +1,52 @@
+body{
+  font-family: Arial, sans-serif;
+  background:#0f2027;
+  color:white;
+  text-align:center;
+  padding:10px;
+}
+.container{
+  max-width:600px;
+  margin:auto;
+  background:#111;
+  padding:20px;
+  border-radius:15px;
+}
+.logo{width:120px;}
+.topo{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.timer{
+  background:#ff4d4d;
+  padding:5px 10px;
+  border-radius:8px;
+}
+#opcoes button{
+  width:100%;
+  margin:6px 0;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  text-align:left;
+  cursor:pointer;
+}
+.correta{background:#28a745;}
+.errada{background:#dc3545;}
+.progress{
+  background:#444;
+  height:10px;
+  border-radius:10px;
+  margin:10px 0;
+}
+#progressBar{
+  height:10px;
+  width:0%;
+  border-radius:10px;
+}
+.hidden{display:none;}
+#mensagemMotivadora{
+  color:#00ffcc;
+  font-weight:bold;
+}

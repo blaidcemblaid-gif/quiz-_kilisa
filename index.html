@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Centro Kilisa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="capa">
+  <img src="logo.png" class="logo">
+  <h1>Centro de Estudos e Formação Profissional Kilisa</h1>
+  <p>Aprenda hoje, trabalhe amanhã. Teste seus conhecimentos!</p>
+  <button onclick="startQuiz()">▶ Iniciar Quiz</button>
+</div>
+
+<div class="container hidden" id="quiz">
+  <div class="topo">
+    <h3 id="nivelTitulo"></h3>
+    <div class="timer">⏱️ <span id="tempo">35</span>s</div>
+  </div>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <p id="pergunta"></p>
+  <div id="opcoes"></div>
+
+  <p id="mensagemMotivadora"></p>
+
+  <button id="btnProximo" onclick="proximaPergunta()" disabled>Próximo ➡</button>
+</div>
+
+<div class="container hidden" id="resultado">
+  <h2>🎓 Parabéns!</h2>
+  <p>
+    Invista no seu futuro no Centro Kilisa.  
+    Cursos práticos, professores qualificados e oportunidades reais.
+  </p>
+  <p><strong>📞 Contacto: 872317314</strong></p>
+</div>
+
+<audio id="somAcerto" src="acerto.mp3"></audio>
+<audio id="somErro" src="erro.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
